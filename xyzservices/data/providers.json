@@ -910,6 +910,14 @@
             "max_zoom": 16,
             "name": "Esri.WorldGrayCanvas"
         },
+        "WorldDarkGrayCanvas": {
+            "url": "https://server.arcgisonline.com/ArcGIS/rest/services/{variant}/MapServer/tile/{z}/{y}/{x}",
+            "variant": "Canvas/World_Dark_Gray_Base",
+            "html_attribution": "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community",
+            "attribution": "Tiles (C) Esri -- Esri, HERE, Garmin, (C) OpenStreetMap contributors, and the GIS user community",
+            "max_zoom": 16,
+            "name": "Esri.WorldDarkGrayCanvas"
+        },
         "ArcticImagery": {
             "url": "http://server.arcgisonline.com/ArcGIS/rest/services/Polar/Arctic_Imagery/MapServer/tile/{z}/{y}/{x}",
             "variant": "Arctic_Imagery",
@@ -6502,12 +6510,12 @@
                 ]
             ],
             "min_zoom": 0,
-            "max_zoom": 17,
+            "max_zoom": 16,
             "format": "image/png",
             "style": "normal",
             "variant": "GEOGRAPHICALGRIDSYSTEMS.SLOPES.MOUNTAIN",
             "name": "GeoportailFrance.Geographicalgridsystems_Slopes_Mountain",
-            "TileMatrixSet": "PM_0_17",
+            "TileMatrixSet": "PM_0_16",
             "apikey": "your_api_key_here"
         },
         "Geographicalgridsystems_Slopes_Pac": {
@@ -7175,6 +7183,29 @@
             "style": "normal",
             "variant": "IGNF_COSIA_2024-2026",
             "name": "GeoportailFrance.Ignf_cosia_2024-2026",
+            "TileMatrixSet": "PM_6_18",
+            "apikey": "your_api_key_here"
+        },
+        "Ignf_debroussaillement-zones-old": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    41.3252,
+                    -5.1505
+                ],
+                [
+                    51.0991,
+                    9.5705
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 18,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "IGNF_DEBROUSSAILLEMENT-ZONES-OLD",
+            "name": "GeoportailFrance.Ignf_debroussaillement-zones-old",
             "TileMatrixSet": "PM_6_18",
             "apikey": "your_api_key_here"
         },
@@ -8311,21 +8342,21 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    -21.4215,
-                    -63.1055
+                    -27.0,
+                    -178.0
                 ],
                 [
-                    51.2711,
-                    55.8984
+                    51.0,
+                    167.0
                 ]
             ],
             "min_zoom": 6,
-            "max_zoom": 16,
+            "max_zoom": 15,
             "format": "image/png",
             "style": "normal",
             "variant": "IMPACTS-CLIMAT-Localisation-arrets-bus",
             "name": "GeoportailFrance.Impacts-climat-localisation-arrets-bus",
-            "TileMatrixSet": "PM_6_16",
+            "TileMatrixSet": "PM_6_15",
             "apikey": "your_api_key_here"
         },
         "Impacts-climat-monuments-nationaux": {
@@ -11249,29 +11280,6 @@
             "TileMatrixSet": "2154_5cm_6_22",
             "apikey": "your_api_key_here"
         },
-        "Mb_smn76_lh_smn_mbe": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.4331,
-                    0.0285308
-                ],
-                [
-                    49.616,
-                    0.171565
-                ]
-            ],
-            "min_zoom": 16,
-            "max_zoom": 20,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "MB_SMN76_lh_smn_mbe",
-            "name": "GeoportailFrance.Mb_smn76_lh_smn_mbe",
-            "TileMatrixSet": "2154_5cm_16_20",
-            "apikey": "your_api_key_here"
-        },
         "Mgp_planification_scot2023_energie": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -11500,52 +11508,6 @@
             "variant": "NATURALRISKZONES.1910FLOODEDWATERSHEDS",
             "name": "GeoportailFrance.Naturalriskzones_1910floodedwatersheds",
             "TileMatrixSet": "PM_6_16",
-            "apikey": "your_api_key_here"
-        },
-        "Nl_ign_test_smn76_le_havre_full": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.4331,
-                    0.0285308
-                ],
-                [
-                    49.6192,
-                    0.309427
-                ]
-            ],
-            "min_zoom": 16,
-            "max_zoom": 20,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "NL_IGN_Test_SMN76_Le_Havre_full",
-            "name": "GeoportailFrance.Nl_ign_test_smn76_le_havre_full",
-            "TileMatrixSet": "2154_5cm_16_20",
-            "apikey": "your_api_key_here"
-        },
-        "Natura_2000": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    41.3252,
-                    -5.1505
-                ],
-                [
-                    51.0991,
-                    9.5705
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 13,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "Natura_2000",
-            "name": "GeoportailFrance.Natura_2000",
-            "TileMatrixSet": "PM_6_13",
             "apikey": "your_api_key_here"
         },
         "Ocsge-artificialisation-exemptions_2016-2017": {
@@ -14038,7 +14000,7 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    -38.7778,
+                    -46.4918,
                     -63.1796
                 ],
                 [
@@ -14544,12 +14506,12 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    40.0,
-                    -6.0
+                    -21.4013,
+                    -67.7214
                 ],
                 [
-                    52.0,
-                    10.0
+                    51.0945,
+                    55.8464
                 ]
             ],
             "min_zoom": 3,
@@ -16178,12 +16140,12 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    41.3252,
-                    -5.1505
+                    -80.0,
+                    -180.0
                 ],
                 [
-                    51.0991,
-                    9.5705
+                    80.0,
+                    180.0
                 ]
             ],
             "min_zoom": 6,
@@ -16311,6 +16273,52 @@
             "TileMatrixSet": "2154_5cm_6_22",
             "apikey": "your_api_key_here"
         },
+        "Pcrs79_2025": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    45.962,
+                    -0.908306
+                ],
+                [
+                    47.1147,
+                    0.227167
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 22,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "PCRS79_2025",
+            "name": "GeoportailFrance.Pcrs79_2025",
+            "TileMatrixSet": "2154_5cm_6_22",
+            "apikey": "your_api_key_here"
+        },
+        "Pcrs79_2026": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    45.962,
+                    -0.908307
+                ],
+                [
+                    47.1147,
+                    0.227167
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 22,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "PCRS79_2026",
+            "name": "GeoportailFrance.Pcrs79_2026",
+            "TileMatrixSet": "2154_5cm_6_22",
+            "apikey": "your_api_key_here"
+        },
         "Pcrs79_initial": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -16334,165 +16342,50 @@
             "TileMatrixSet": "2154_5cm_6_22",
             "apikey": "your_api_key_here"
         },
-        "Pcrs86_bloca_80": {
+        "Pcrs86_bloci_correction": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    46.9816,
-                    -0.112282
+                    46.3286,
+                    0.116349
                 ],
                 [
-                    47.1829,
-                    0.330553
+                    46.6722,
+                    0.140873
                 ]
             ],
             "min_zoom": 6,
             "max_zoom": 22,
             "format": "image/jpeg",
             "style": "normal",
-            "variant": "PCRS86_blocA_80",
-            "name": "GeoportailFrance.Pcrs86_bloca_80",
+            "variant": "PCRS86_blocI_correction",
+            "name": "GeoportailFrance.Pcrs86_bloci_correction",
             "TileMatrixSet": "2154_5cm_6_22",
             "apikey": "your_api_key_here"
         },
-        "Pcrs86_bloce_80": {
+        "Pcrs_smn76_avec_masque": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    46.2743,
-                    0.937634
+                    49.3717,
+                    0.248937
                 ],
                 [
-                    46.6001,
-                    1.23023
+                    50.0794,
+                    1.71809
                 ]
             ],
-            "min_zoom": 6,
+            "min_zoom": 14,
             "max_zoom": 22,
             "format": "image/jpeg",
             "style": "normal",
-            "variant": "PCRS86_blocE_80",
-            "name": "GeoportailFrance.Pcrs86_bloce_80",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs86_blocg_80": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    46.6676,
-                    -0.0923602
-                ],
-                [
-                    47.0169,
-                    0.934121
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS86_blocG_80",
-            "name": "GeoportailFrance.Pcrs86_blocg_80",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs86_bloch_80": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    46.256,
-                    -0.0758972
-                ],
-                [
-                    46.6721,
-                    0.135488
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS86_blocH_80",
-            "name": "GeoportailFrance.Pcrs86_bloch_80",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs86_bloci_80": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    46.2941,
-                    0.118961
-                ],
-                [
-                    46.6895,
-                    0.948431
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS86_blocI_80",
-            "name": "GeoportailFrance.Pcrs86_bloci_80",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs86_blocm_80": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    46.0383,
-                    0.0924227
-                ],
-                [
-                    46.3121,
-                    0.949857
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS86_blocM_80",
-            "name": "GeoportailFrance.Pcrs86_blocm_80",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs86_maj2026_z8": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    46.4931,
-                    0.254102
-                ],
-                [
-                    46.7338,
-                    0.462104
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS86_maj2026_z8",
-            "name": "GeoportailFrance.Pcrs86_maj2026_z8",
-            "TileMatrixSet": "2154_5cm_6_22",
+            "variant": "PCRS_SMN76_avec_masque",
+            "name": "GeoportailFrance.Pcrs_smn76_avec_masque",
+            "TileMatrixSet": "2154_5cm_14_22",
             "apikey": "your_api_key_here"
         },
         "Pcrs_chantier_1212_douze": {
@@ -17346,6 +17239,52 @@
             "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
+        "Patrinat_carth": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    4.77981,
+                    -63.6158
+                ],
+                [
+                    18.5318,
+                    -51.8916
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "Patrinat_CARTH",
+            "name": "GeoportailFrance.Patrinat_carth",
+            "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
+        "Patrinat_cdl": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.384,
+                    -63.1449
+                ],
+                [
+                    51.0871,
+                    55.8344
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "Patrinat_CDL",
+            "name": "GeoportailFrance.Patrinat_cdl",
+            "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
         "Patrinat_cen": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -17527,6 +17466,29 @@
             "style": "normal",
             "variant": "Patrinat_PPRNN",
             "name": "GeoportailFrance.Patrinat_pprnn",
+            "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
+        "Patrinat_pprnr": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    44.0243,
+                    5.73664
+                ],
+                [
+                    45.1245,
+                    6.91413
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "Patrinat_PPRNR",
+            "name": "GeoportailFrance.Patrinat_pprnr",
             "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
@@ -18381,121 +18343,6 @@
             "TileMatrixSet": "PM_6_18",
             "apikey": "your_api_key_here"
         },
-        "Smn76_e1_1_avec_masque": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.674,
-                    0.271075
-                ],
-                [
-                    49.7889,
-                    0.423977
-                ]
-            ],
-            "min_zoom": 14,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "SMN76_E1_1_avec_masque",
-            "name": "GeoportailFrance.Smn76_e1_1_avec_masque",
-            "TileMatrixSet": "2154_5cm_14_22",
-            "apikey": "your_api_key_here"
-        },
-        "Smn76_e1_2_avec_masque": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.6758,
-                    0.418367
-                ],
-                [
-                    49.8285,
-                    0.514451
-                ]
-            ],
-            "min_zoom": 14,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "SMN76_E1_2_avec_masque",
-            "name": "GeoportailFrance.Smn76_e1_2_avec_masque",
-            "TileMatrixSet": "2154_5cm_14_22",
-            "apikey": "your_api_key_here"
-        },
-        "Smn76_e5_1_avec_masque": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.7945,
-                    0.999023
-                ],
-                [
-                    49.9451,
-                    1.09763
-                ]
-            ],
-            "min_zoom": 14,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "SMN76_E5_1_avec_masque",
-            "name": "GeoportailFrance.Smn76_e5_1_avec_masque",
-            "TileMatrixSet": "2154_5cm_14_22",
-            "apikey": "your_api_key_here"
-        },
-        "Smn76_e5_2_avec_masque": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.823,
-                    1.09287
-                ],
-                [
-                    49.9753,
-                    1.1886
-                ]
-            ],
-            "min_zoom": 14,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "SMN76_E5_2_avec_masque",
-            "name": "GeoportailFrance.Smn76_e5_2_avec_masque",
-            "TileMatrixSet": "2154_5cm_14_22",
-            "apikey": "your_api_key_here"
-        },
-        "Smn76_e6_1_avec_masque": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    49.8182,
-                    1.18362
-                ],
-                [
-                    50.0122,
-                    1.26136
-                ]
-            ],
-            "min_zoom": 14,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "SMN76_E6_1_avec_masque",
-            "name": "GeoportailFrance.Smn76_e6_1_avec_masque",
-            "TileMatrixSet": "2154_5cm_14_22",
-            "apikey": "your_api_key_here"
-        },
         "Spot-edugeo_pyr-png_wld_wm": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -18563,29 +18410,6 @@
             "variant": "SYDESL_ORTHO_71_WMTS",
             "name": "GeoportailFrance.Sydesl_ortho_71_wmts",
             "TileMatrixSet": "2154_5cm_10_22",
-            "apikey": "your_api_key_here"
-        },
-        "Test_impacts-climat-ptge": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    42.2886,
-                    -2.27
-                ],
-                [
-                    50.9094,
-                    9.7475
-                ]
-            ],
-            "min_zoom": 4,
-            "max_zoom": 14,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "TEST_IMPACTS-CLIMAT-PTGE",
-            "name": "GeoportailFrance.Test_impacts-climat-ptge",
-            "TileMatrixSet": "PM_4_14",
             "apikey": "your_api_key_here"
         },
         "Test_pbe_le_havre": {
@@ -18686,12 +18510,12 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    44.1893,
-                    5.44835
+                    -21.5973,
+                    -63.2812
                 ],
                 [
-                    46.4052,
-                    7.20036
+                    53.4948,
+                    55.8984
                 ]
             ],
             "min_zoom": 6,
@@ -18910,52 +18734,6 @@
             "TileMatrixSet": "PM_0_18",
             "apikey": "your_api_key_here"
         },
-        "Vaucluse-1973-pan-cosia": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    43.6419,
-                    4.62822
-                ],
-                [
-                    44.3446,
-                    5.78096
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 19,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "VAUCLUSE-1973-PAN-COSIA",
-            "name": "GeoportailFrance.Vaucluse-1973-pan-cosia",
-            "TileMatrixSet": "PM_0_19",
-            "apikey": "your_api_key_here"
-        },
-        "Vaucluse-1973-pan-cosia-artif": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    43.6419,
-                    4.62822
-                ],
-                [
-                    44.3446,
-                    5.78096
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 19,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "VAUCLUSE-1973-PAN-COSIA-ARTIF",
-            "name": "GeoportailFrance.Vaucluse-1973-pan-cosia-artif",
-            "TileMatrixSet": "PM_0_19",
-            "apikey": "your_api_key_here"
-        },
         "Vaucluse-1996-ortho": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -18985,12 +18763,12 @@
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    43.6419,
-                    4.62822
+                    43.6329,
+                    4.62641
                 ],
                 [
-                    44.3446,
-                    5.78096
+                    44.371,
+                    5.79424
                 ]
             ],
             "min_zoom": 0,
@@ -18999,52 +18777,6 @@
             "style": "normal",
             "variant": "VAUCLUSE-1996-PAN-COSIA",
             "name": "GeoportailFrance.Vaucluse-1996-pan-cosia",
-            "TileMatrixSet": "PM_0_19",
-            "apikey": "your_api_key_here"
-        },
-        "Vaucluse-1996-pan-cosia-artif": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    43.6419,
-                    4.62822
-                ],
-                [
-                    44.3446,
-                    5.78096
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 19,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "VAUCLUSE-1996-PAN-COSIA-ARTIF",
-            "name": "GeoportailFrance.Vaucluse-1996-pan-cosia-artif",
-            "TileMatrixSet": "PM_0_19",
-            "apikey": "your_api_key_here"
-        },
-        "Vaucluse-1996-rgb-cosia": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    43.6419,
-                    4.62822
-                ],
-                [
-                    44.3446,
-                    5.78096
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 19,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "VAUCLUSE-1996-RGB-COSIA",
-            "name": "GeoportailFrance.Vaucluse-1996-rgb-cosia",
             "TileMatrixSet": "PM_0_19",
             "apikey": "your_api_key_here"
         },
@@ -19255,6 +18987,29 @@
             "TileMatrixSet": "PM_0_16",
             "apikey": "your_api_key_here"
         },
+        "Ccin_test_cartes_gouv_2026_wmts": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    47.0206,
+                    -2.31523
+                ],
+                [
+                    47.0261,
+                    -2.31243
+                ]
+            ],
+            "min_zoom": 14,
+            "max_zoom": 22,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "ccin_test_cartes_gouv_2026_wmts",
+            "name": "GeoportailFrance.Ccin_test_cartes_gouv_2026_wmts",
+            "TileMatrixSet": "2154_5cm_14_22",
+            "apikey": "your_api_key_here"
+        },
         "Communes_classes_tourime": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -19278,6 +19033,29 @@
             "TileMatrixSet": "PM_4_14",
             "apikey": "your_api_key_here"
         },
+        "Communes_stations_classees_tourisme": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    41.3252,
+                    -5.1505
+                ],
+                [
+                    51.0991,
+                    9.5705
+                ]
+            ],
+            "min_zoom": 4,
+            "max_zoom": 14,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "communes_stations_classees_tourisme",
+            "name": "GeoportailFrance.Communes_stations_classees_tourisme",
+            "TileMatrixSet": "PM_4_14",
+            "apikey": "your_api_key_here"
+        },
         "Ehpad_hopitaux_france": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -19285,7 +19063,7 @@
             "bounds": [
                 [
                     -21.4215,
-                    -178.242
+                    -61.5234
                 ],
                 [
                     51.2711,
@@ -19299,29 +19077,6 @@
             "variant": "ehpad_hopitaux_france",
             "name": "GeoportailFrance.Ehpad_hopitaux_france",
             "TileMatrixSet": "PM_4_15",
-            "apikey": "your_api_key_here"
-        },
-        "Filieres_principales_agricoles_par_commune": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    -21.4215,
-                    -61.875
-                ],
-                [
-                    51.2711,
-                    55.8984
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 12,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Filieres principales agricoles par commune",
-            "variant": "filieres_principales_agricoles_par_commune",
-            "name": "GeoportailFrance.Filieres_principales_agricoles_par_commune",
-            "TileMatrixSet": "PM_0_12",
             "apikey": "your_api_key_here"
         },
         "Flux_1401_test_composition_cacheqgis_baptisee": {
@@ -19347,52 +19102,6 @@
             "TileMatrixSet": "2154_5cm_14_22",
             "apikey": "your_api_key_here"
         },
-        "Frequentation_ferroviaire_en_gare": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    42.1406,
-                    -4.57031
-                ],
-                [
-                    51.2711,
-                    8.4375
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 16,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Frequentation ferroviaire en gare voyageur",
-            "variant": "frequentation_ferroviaire_en_gare",
-            "name": "GeoportailFrance.Frequentation_ferroviaire_en_gare",
-            "TileMatrixSet": "PM_0_16",
-            "apikey": "your_api_key_here"
-        },
-        "Frequentation_ferroviaire_en_gare_voyageur": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    42.1406,
-                    -4.57031
-                ],
-                [
-                    51.2711,
-                    8.4375
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 16,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Frequentation ferroviaire en gare voyageur",
-            "variant": "frequentation_ferroviaire_en_gare_voyageur",
-            "name": "GeoportailFrance.Frequentation_ferroviaire_en_gare_voyageur",
-            "TileMatrixSet": "PM_0_16",
-            "apikey": "your_api_key_here"
-        },
         "Hedge_Hedge": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -19416,75 +19125,6 @@
             "TileMatrixSet": "PM_7_18",
             "apikey": "your_api_key_here"
         },
-        "Icu_wmts": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    43.3258,
-                    1.05469
-                ],
-                [
-                    43.8745,
-                    1.82373
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 16,
-            "format": "image/jpeg",
-            "style": "ICU",
-            "variant": "icu_wmts",
-            "name": "GeoportailFrance.Icu_wmts",
-            "TileMatrixSet": "PM_0_16",
-            "apikey": "your_api_key_here"
-        },
-        "Impacts-climat_-_taux_moyen_journalier_annuel": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    42.4513,
-                    -1.79562
-                ],
-                [
-                    51.072,
-                    7.85
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 11,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Taux Moyen Journalier Annuel",
-            "variant": "impacts-climat_-_taux_moyen_journalier_annuel",
-            "name": "GeoportailFrance.Impacts-climat_-_taux_moyen_journalier_annuel",
-            "TileMatrixSet": "PM_0_11",
-            "apikey": "your_api_key_here"
-        },
-        "Impacts-climat_-_taux_moyen_journalier_annuel__wmts": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    42.4513,
-                    -1.79562
-                ],
-                [
-                    51.072,
-                    7.85
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 11,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Taux Moyen Journalier Annuel",
-            "variant": "impacts-climat_-_taux_moyen_journalier_annuel__wmts",
-            "name": "GeoportailFrance.Impacts-climat_-_taux_moyen_journalier_annuel__wmts",
-            "TileMatrixSet": "PM_0_11",
-            "apikey": "your_api_key_here"
-        },
         "Licence_sv_wmts": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -19506,29 +19146,6 @@
             "variant": "licence_sv_wmts",
             "name": "GeoportailFrance.Licence_sv_wmts",
             "TileMatrixSet": "PM_0_16",
-            "apikey": "your_api_key_here"
-        },
-        "Localisation_captages_eau": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    -21.4215,
-                    -61.875
-                ],
-                [
-                    51.2711,
-                    55.8984
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 12,
-            "format": "image/jpeg",
-            "style": "localisation_captages_eau",
-            "variant": "localisation_captages_eau",
-            "name": "GeoportailFrance.Localisation_captages_eau",
-            "TileMatrixSet": "PM_0_12",
             "apikey": "your_api_key_here"
         },
         "Orthophoto_1947_calvados": {
@@ -19646,75 +19263,6 @@
             "TileMatrixSet": "PM_0_18",
             "apikey": "your_api_key_here"
         },
-        "Part_de_la_population_agee_de_plus_de_65_ans_par_commune": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    -21.4215,
-                    -61.875
-                ],
-                [
-                    51.2711,
-                    55.8984
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 13,
-            "format": "image/jpeg",
-            "style": "IMPACTS-CLIMAT - Part de la population ag\u00e9e de plus de 65 ans par commune",
-            "variant": "part_de_la_population_agee_de_plus_de_65_ans_par_commune",
-            "name": "GeoportailFrance.Part_de_la_population_agee_de_plus_de_65_ans_par_commune",
-            "TileMatrixSet": "PM_0_13",
-            "apikey": "your_api_key_here"
-        },
-        "Part_logements_dpe_commune_france": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    -21.4215,
-                    -61.875
-                ],
-                [
-                    51.2711,
-                    55.8984
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 11,
-            "format": "image/jpeg",
-            "style": "test_dpe",
-            "variant": "part_logements_dpe_commune_france",
-            "name": "GeoportailFrance.Part_logements_dpe_commune_france",
-            "TileMatrixSet": "PM_0_11",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs_52_3857_wmts": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    47.8827,
-                    4.60325
-                ],
-                [
-                    48.7695,
-                    4.93201
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 21,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "pcrs_52_3857_wmts",
-            "name": "GeoportailFrance.Pcrs_52_3857_wmts",
-            "TileMatrixSet": "PM_0_21",
-            "apikey": "your_api_key_here"
-        },
         "Pcrs_cc_ile_de_noirmoutier_2026_wmts": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -19805,29 +19353,6 @@
             "variant": "route500logoplugin_WMTS",
             "name": "GeoportailFrance.Route500logoplugin_wmts",
             "TileMatrixSet": "PM_5_17",
-            "apikey": "your_api_key_here"
-        },
-        "Service_el11_wmts": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    47.8951,
-                    4.6234
-                ],
-                [
-                    48.7652,
-                    4.92393
-                ]
-            ],
-            "min_zoom": 0,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "service_el11_wmts",
-            "name": "GeoportailFrance.Service_el11_wmts",
-            "TileMatrixSet": "2154_5cm_0_22",
             "apikey": "your_api_key_here"
         },
         "Sigio_mask_v4": {
@@ -20057,13 +19582,6 @@
             "html_attribution": "Tiles courtesy of the <a href=\"https://usgs.gov/\">U.S. Geological Survey</a>",
             "attribution": "Tiles courtesy of the U.S. Geological Survey",
             "name": "USGS.USImagery"
-        },
-        "USImageryTopo": {
-            "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}",
-            "max_zoom": 16,
-            "html_attribution": "Tiles courtesy of the <a href=\"https://usgs.gov/\">U.S. Geological Survey</a>",
-            "attribution": "Tiles courtesy of the U.S. Geological Survey",
-            "name": "USGS.USImageryTopo"
         }
     },
     "WaymarkedTrails": {

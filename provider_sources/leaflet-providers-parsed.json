@@ -872,6 +872,14 @@
             "attribution": "Tiles (C) Esri -- Esri, DeLorme, NAVTEQ",
             "max_zoom": 16,
             "name": "Esri.WorldGrayCanvas"
+        },
+        "WorldDarkGrayCanvas": {
+            "url": "https://server.arcgisonline.com/ArcGIS/rest/services/{variant}/MapServer/tile/{z}/{y}/{x}",
+            "variant": "Canvas/World_Dark_Gray_Base",
+            "html_attribution": "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community",
+            "attribution": "Tiles (C) Esri -- Esri, HERE, Garmin, (C) OpenStreetMap contributors, and the GIS user community",
+            "max_zoom": 16,
+            "name": "Esri.WorldDarkGrayCanvas"
         }
     },
     "OpenWeatherMap": {
@@ -2397,13 +2405,6 @@
             "html_attribution": "Tiles courtesy of the <a href=\"https://usgs.gov/\">U.S. Geological Survey</a>",
             "attribution": "Tiles courtesy of the U.S. Geological Survey",
             "name": "USGS.USImagery"
-        },
-        "USImageryTopo": {
-            "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}",
-            "max_zoom": 16,
-            "html_attribution": "Tiles courtesy of the <a href=\"https://usgs.gov/\">U.S. Geological Survey</a>",
-            "attribution": "Tiles courtesy of the U.S. Geological Survey",
-            "name": "USGS.USImageryTopo"
         }
     },
     "WaymarkedTrails": {
@@ -2632,7 +2633,7 @@
     },
     "_meta": {
         "description": "JSON representation of the leaflet providers defined by the leaflet-providers.js extension to Leaflet (https://github.com/leaflet-extras/leaflet-providers)",
-        "date_of_creation": "2026-11-16",
-        "commit": "commit b01784b431050168d5bc6d61437eedfbd0a20d79 (docs(changelog): # 709)"
+        "date_of_creation": "2026-12-02",
+        "commit": "commit 4e98ad3765e71c290864e7d531d7e3a590748b46 (docs(changelog): #716)"
     }
 }
