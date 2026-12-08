@@ -135,7 +135,9 @@ Map(api_key=os.environ["LS_API_KEY"], center=(51.5, -0.1), zoom=10, basemap=prov
 
 ## Greppo
 
-In a Greppo app, pass the provider to `base_layer()`.
+Pass the provider to `base_layer()`. Save the setup and this example in
+`app.py`, then run `greppo serve app.py`. Greppo 0.0.33 requires a Python
+version earlier than 3.14.
 
 ```python
 from greppo import app
