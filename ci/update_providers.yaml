@@ -6,7 +6,7 @@ dependencies:
   # tests
   - pytest
   - pytest-cov
-  - selenium==4.10
+  - selenium
   - geckodriver
   - firefox
   - gitpython

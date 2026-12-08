@@ -6,19 +6,19 @@ build-backend = "setuptools.build_meta"
 name = "xyzservices"
 description = "Source of XYZ tiles providers"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 authors = [
     { name = "Dani Arribas-Bel", email = "daniel.arribas.bel@gmail.com" },
     { name = "Martin Fleischmann", email = "martin@martinfleischmann.net" },
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: GIS",
 ]
 dynamic = ["version"]
-license-files = ["LICENSE"]
 
 [project.urls]
 Homepage = "https://github.com/geopandas/xyzservices"
@@ -44,7 +44,6 @@ xyzservices = ["data/providers.json"]
 line-length = 88
 lint.select = ["E", "F", "W", "I", "UP", "N", "B", "A", "C4", "SIM", "ARG"]
 exclude = ["provider_sources/_compress_providers.py", "doc"]
-target-version = "py38"
 lint.ignore = ["B006", "A003", "B904", "C420"]
 
 [tool.pytest.ini_options]
