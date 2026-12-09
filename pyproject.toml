@@ -1,6 +1,6 @@
 [build-system]
-requires = ["setuptools>=77", "setuptools_scm[toml]>=6.2"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling>=1.5", "hatch-vcs"]
+build-backend = "hatchling.build"
 
 [project]
 name = "xyzservices"
@@ -24,21 +24,20 @@ dynamic = ["version"]
 Homepage = "https://github.com/geopandas/xyzservices"
 Repository = "https://github.com/geopandas/xyzservices"
 
-[tool.setuptools]
-include-package-data = true
+[tool.hatch.version]
+source = "vcs"
 
-[tool.setuptools.packages.find]
-include = ["xyzservices*"]
-namespaces = false
-exclude = ["tests"]
+[tool.hatch.build.targets.sdist]
+include = [
+    "/*.md",
+    "/Makefile",
+    "/doc/**",
+    "/provider_sources/**",
+    "/xyzservices/**",
+]
 
-[tool.setuptools.package-data]
-xyzservices = ["data/providers.json"]
-
-[tool.setuptools.data-files]
-"share/xyzservices" = ["xyzservices/data/providers.json"]
-
-[tool.setuptools_scm]
+[tool.hatch.build.targets.wheel.shared-data]
+"xyzservices/data/providers.json" = "share/xyzservices/providers.json"
 
 [tool.ruff]
 line-length = 88
