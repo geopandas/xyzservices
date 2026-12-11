@@ -1,7 +1,11 @@
+import io
+import json
+import urllib.request
 from urllib.error import URLError
 
 import pytest
 
+import xyzservices
 import xyzservices.providers as xyz
 from xyzservices import Bunch, TileProvider
 
@@ -283,3 +287,128 @@ def test_query_name():
     queried = xyz.query_name(option_with_underscore)
     assert isinstance(queried, TileProvider)
     assert queried.name == option_with_underscore
+
+
+def test_load_json_local(tmp_path):
+    payload = {
+        "SingleCustom": {
+            "name": "SingleCustom",
+            "url": "https://example.com/single/{z}/{x}/{y}.png",
+            "attribution": "(C) Example",
+            "max_zoom": 18,
+        },
+        "CustomGroup": {
+            "Light": {
+                "name": "CustomGroup.Light",
+                "url": "https://example.com/light/{z}/{x}/{y}.png",
+                "attribution": "(C) Example",
+            },
+            "Dark": {
+                "name": "CustomGroup.Dark",
+                "url": "https://example.com/dark/{z}/{x}/{y}.png",
+                "attribution": "(C) Example",
+            },
+        },
+    }
+    json_file = tmp_path / "providers.json"
+    json_file.write_text(json.dumps(payload), encoding="utf-8")
+
+    for source in (json_file, str(json_file), json_file.as_uri()):
+        loaded = xyzservices.load_json(source)
+        assert isinstance(loaded, Bunch)
+        assert isinstance(loaded.SingleCustom, TileProvider)
+        assert not isinstance(loaded.CustomGroup, TileProvider)
+        assert isinstance(loaded.CustomGroup, Bunch)
+        assert isinstance(loaded.CustomGroup.Light, TileProvider)
+        assert loaded.CustomGroup.Dark.build_url(1, 2, 3) == (
+            "https://example.com/dark/3/1/2.png"
+        )
+
+
+def test_load_json_remote(monkeypatch):
+    payload = json.dumps(
+        {
+            "RemoteProvider": {
+                "name": "RemoteProvider",
+                "url": "https://remote.example.com/{z}/{x}/{y}.png",
+                "attribution": "(C) Remote",
+            }
+        }
+    ).encode("utf-8")
+    requested_urls = []
+
+    def fake_urlopen(url):
+        requested_urls.append(url)
+        return io.BytesIO(payload)
+
+    monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
+
+    url = "https://remote.example.com/providers.json"
+    loaded = xyzservices.load_json(url)
+    assert requested_urls == [url]
+    assert isinstance(loaded, Bunch)
+    assert isinstance(loaded.RemoteProvider, TileProvider)
+    assert loaded.RemoteProvider.url == "https://remote.example.com/{z}/{x}/{y}.png"
+
+    http_url = "http://remote.example.com/providers.json"
+    target = Bunch()
+    target.load_json(http_url)
+    assert requested_urls == [url, http_url]
+    assert isinstance(target.RemoteProvider, TileProvider)
+    assert target.RemoteProvider.name == "RemoteProvider"
+
+
+def test_bunch_load_json_merges_existing(tmp_path, basic_provider, html_attr_provider):
+    existing = Bunch(
+        Existing=basic_provider,
+        Group=Bunch(First=html_attr_provider),
+    )
+    payload = {
+        "Added": {
+            "name": "Added",
+            "url": "https://example.com/added/{z}/{x}/{y}.png",
+            "attribution": "(C) Example",
+        },
+        "Group": {
+            "Second": {
+                "name": "Group.Second",
+                "url": "https://example.com/second/{z}/{x}/{y}.png",
+                "attribution": "(C) Example",
+            }
+        },
+    }
+    json_file = tmp_path / "extra.json"
+    json_file.write_text(json.dumps(payload), encoding="utf-8")
+
+    result = existing.load_json(json_file)
+    assert result is None
+    assert existing.Existing is basic_provider
+    assert isinstance(existing.Added, TileProvider)
+    assert existing.Group.First is html_attr_provider
+    assert isinstance(existing.Group.Second, TileProvider)
+    assert existing.Group.Second.name == "Group.Second"
+
+
+def test_load_json_errors(tmp_path, basic_provider):
+    valid_file = tmp_path / "valid.json"
+    valid_file.write_text("{}", encoding="utf-8")
+    with pytest.raises(TypeError, match="cannot be called on a `TileProvider`"):
+        basic_provider.load_json(valid_file)
+
+    list_file = tmp_path / "list.json"
+    list_file.write_text("[]", encoding="utf-8")
+    with pytest.raises(ValueError, match="Expected a JSON object"):
+        xyzservices.load_json(list_file)
+
+    bad_entry = tmp_path / "bad_entry.json"
+    bad_entry.write_text(json.dumps({"Broken": "not-a-dict"}), encoding="utf-8")
+    with pytest.raises(ValueError, match="Invalid provider definition"):
+        xyzservices.load_json(bad_entry)
+
+    missing_url = tmp_path / "missing_url.json"
+    missing_url.write_text(
+        json.dumps({"MissingUrl": {"name": "MissingUrl", "attribution": "A"}}),
+        encoding="utf-8",
+    )
+    with pytest.raises(AttributeError, match="`url`"):
+        xyzservices.load_json(missing_url)

@@ -5,12 +5,13 @@ Utilities to support XYZservices
 from __future__ import annotations
 
 import json
+import os
 import urllib.request
 import uuid
 import warnings
 from html import escape
 from typing import Callable
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 QUERY_NAME_TRANSLATION = str.maketrans({x: "" for x in "., -_/"})
 
@@ -293,6 +294,28 @@ class Bunch(dict):
             return xyz_flat_lower[name_clean]
 
         raise ValueError(f"No matching provider found for the query '{name}'.")
+
+    def load_json(self, path_or_url: str | os.PathLike) -> None:
+        """Load providers from a JSON file or URL and append them to the :class:`Bunch`.
+
+        If a nested :class:`Bunch` with the same key already exists, its entries are
+        updated recursively rather than overwriting the existing group.
+
+        Parameters
+        ----------
+        path_or_url : str or os.PathLike
+            Local file path or remote URL pointing to a JSON file structured according
+            to the ``xyzservices`` providers schema.
+
+        Examples
+        --------
+        >>> import xyzservices.providers as xyz
+        >>> xyz.load_json("my_list.json")  # doctest: +SKIP
+        """
+        if isinstance(self, TileProvider):
+            raise TypeError("`load_json` cannot be called on a `TileProvider`.")
+
+        _update_bunch(self, load_json(path_or_url))
 
 
 class TileProvider(Bunch):
@@ -598,23 +621,84 @@ class TileProvider(Bunch):
         )
 
 
-def _load_json(f):
-    data = json.loads(f)
+def _parse_providers(data: dict) -> Bunch:
+    if not isinstance(data, dict):
+        raise ValueError(
+            "Expected a JSON object mapping provider names to definitions."
+        )
 
     providers = Bunch()
 
-    for provider_name in data:
-        provider = data[provider_name]
+    for provider_name, provider in data.items():
+        if not isinstance(provider, dict):
+            raise ValueError(
+                f"Invalid provider definition for '{provider_name}': "
+                "expected a JSON object."
+            )
 
         if "url" in provider:
             providers[provider_name] = TileProvider(provider)
-
+        elif provider and all(isinstance(v, dict) for v in provider.values()):
+            providers[provider_name] = _parse_providers(provider)
+        elif not provider:
+            providers[provider_name] = Bunch()
         else:
-            providers[provider_name] = Bunch(
-                {i: TileProvider(provider[i]) for i in provider}
-            )
+            providers[provider_name] = TileProvider(provider)
 
     return providers
+
+
+def _update_bunch(target: Bunch, source: Bunch) -> None:
+    for key, value in source.items():
+        existing = target.get(key)
+        if (
+            isinstance(existing, Bunch)
+            and not isinstance(existing, TileProvider)
+            and isinstance(value, Bunch)
+            and not isinstance(value, TileProvider)
+        ):
+            _update_bunch(existing, value)
+        else:
+            target[key] = value
+
+
+def _load_json(f):
+    data = json.loads(f)
+    return _parse_providers(data)
+
+
+def load_json(path_or_url: str | os.PathLike) -> Bunch:
+    """Load providers from a local JSON file or remote URL into a :class:`Bunch`.
+
+    Parameters
+    ----------
+    path_or_url : str or os.PathLike
+        Local file path or remote URL pointing to a JSON file structured according to
+        the ``xyzservices`` providers schema.
+
+    Returns
+    -------
+    providers : Bunch
+        :class:`Bunch` of :class:`TileProvider` objects (and nested :class:`Bunch`
+        groups) parsed from the JSON source.
+
+    Examples
+    --------
+    >>> import xyzservices
+    >>> providers = xyzservices.load_json("my_list.json")  # doctest: +SKIP
+    """
+    if isinstance(path_or_url, str) and urlparse(path_or_url).scheme in (
+        "http",
+        "https",
+        "file",
+    ):
+        with urllib.request.urlopen(path_or_url) as response:
+            content = response.read()
+    else:
+        with open(path_or_url, encoding="utf-8") as f:
+            content = f.read()
+
+    return _load_json(content)
 
 
 CSS_STYLE = """

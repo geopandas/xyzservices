@@ -14,7 +14,9 @@ Python API
 
 .. autoclass:: Bunch
    :exclude-members: clear, copy, fromkeys, get, items, keys, pop, popitem, setdefault, update, values
-   :members: filter, flatten, query_name
+   :members: filter, flatten, query_name, load_json
+
+.. autofunction:: load_json
 
 Providers JSON
 --------------
