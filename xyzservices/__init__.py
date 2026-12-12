@@ -1,4 +1,4 @@
-from .lib import Bunch, TileProvider  # noqa
+from .lib import Bunch, TileProvider, load_json  # noqa
 from .providers import providers  # noqa
 
 from importlib.metadata import version, PackageNotFoundError
