@@ -309,6 +309,7 @@ def test_load_json_local(tmp_path):
                 "attribution": "(C) Example",
             },
         },
+        "EmptyGroup": {},
     }
     json_file = tmp_path / "providers.json"
     json_file.write_text(json.dumps(payload), encoding="utf-8")
@@ -323,6 +324,9 @@ def test_load_json_local(tmp_path):
         assert loaded.CustomGroup.Dark.build_url(1, 2, 3) == (
             "https://example.com/dark/3/1/2.png"
         )
+        assert isinstance(loaded.EmptyGroup, Bunch)
+        assert not isinstance(loaded.EmptyGroup, TileProvider)
+        assert loaded.EmptyGroup == Bunch()
 
 
 def test_load_json_remote(monkeypatch):
