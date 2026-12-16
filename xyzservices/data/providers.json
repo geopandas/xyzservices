@@ -1129,384 +1129,299 @@
     },
     "HERE": {
         "exploreDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "explore.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.exploreDay"
         },
         "liteDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "lite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.liteDay"
         },
         "logisticsDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "logistics.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.logisticsDay"
         },
         "topoDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "topo.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.topoDay"
         },
         "logisticsNight": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "logistics.night",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.logisticsNight"
         },
         "exploreNight": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "explore.night",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.exploreNight"
         },
         "topoNight": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "topo.night",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.topoNight"
         },
         "liteNight": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "lite.night",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.liteNight"
         },
         "exploreSatelliteDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "explore.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.exploreSatelliteDay"
         },
         "liteSatelliteDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "lite.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.liteSatelliteDay"
         },
         "logisticsSatelliteDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "base",
             "variant": "logistics.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.logisticsSatelliteDay"
         },
         "basicMap": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "background",
             "variant": "explore.day",
             "max_zoom": 20,
-            "type": "basetile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.basicMap"
         },
         "mapLabels": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
+            "resource": "label",
             "variant": "explore.day",
             "max_zoom": 20,
-            "type": "labeltile",
             "language": "en",
             "format": "png",
             "size": "256",
             "name": "HERE.mapLabels"
         },
-        "trafficFlow": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
-            "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
-            "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
-            "apiKey": "<insert your apiKey here>",
-            "base": "traffic",
-            "variant": "explore.day",
-            "max_zoom": 20,
-            "type": "flowtile",
-            "language": "en",
-            "format": "png8",
-            "size": "256",
-            "name": "HERE.trafficFlow"
-        },
         "carnavDayGrey": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
-            "variant": "carnav.day.grey",
+            "resource": "base",
+            "variant": "lite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.carnavDayGrey"
         },
         "hybridDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "hybrid.day",
+            "resource": "base",
+            "variant": "explore.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.hybridDay"
         },
         "hybridDayMobile": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "hybrid.day.mobile",
+            "resource": "base",
+            "variant": "explore.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.hybridDayMobile"
         },
         "hybridDayTransit": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "hybrid.day.transit",
+            "resource": "base",
+            "variant": "explore.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.hybridDayTransit"
         },
         "hybridDayGrey": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "hybrid.grey.day",
+            "resource": "base",
+            "variant": "lite.satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.hybridDayGrey"
         },
         "pedestrianDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
-            "variant": "pedestrian.day",
+            "resource": "base",
+            "variant": "explore.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.pedestrianDay"
         },
         "pedestrianNight": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "base",
-            "variant": "pedestrian.night",
+            "resource": "base",
+            "variant": "explore.night",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.pedestrianNight"
         },
         "satelliteDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
+            "resource": "base",
             "variant": "satellite.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.satelliteDay"
         },
         "terrainDay": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "terrain.day",
+            "resource": "base",
+            "variant": "topo.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
             "name": "HERE.terrainDay"
         },
         "terrainDayMobile": {
-            "url": "https://maps.hereapi.com/v3/base/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
+            "url": "https://maps.hereapi.com/v3/{resource}/mc/{z}/{x}/{y}/{format}?style={variant}&size={size}&apiKey={apiKey}&lang={language}",
             "html_attribution": "Map &copy; 1987-2026 <a href=\"http://platform.here.com\">HERE</a>",
             "attribution": "Map (C) 1987-2026 HERE",
-            "subdomains": "1234",
-            "mapID": "newest",
             "apiKey": "<insert your apiKey here>",
-            "base": "aerial",
-            "variant": "terrain.day.mobile",
+            "resource": "base",
+            "variant": "topo.day",
             "max_zoom": 20,
-            "type": "maptile",
             "language": "en",
             "format": "png8",
             "size": "256",
@@ -1638,24 +1553,6 @@
             "variant": "rastertiles/voyager_labels_under",
             "apikey": "<insert your API key here>",
             "name": "CartoDB.VoyagerLabelsUnder"
-        }
-    },
-    "HikeBike": {
-        "HikeBike": {
-            "url": "https://tiles.wmflabs.org/{variant}/{z}/{x}/{y}.png",
-            "max_zoom": 19,
-            "html_attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
-            "attribution": "(C) OpenStreetMap contributors",
-            "variant": "hikebike",
-            "name": "HikeBike.HikeBike"
-        },
-        "HillShading": {
-            "url": "https://tiles.wmflabs.org/{variant}/{z}/{x}/{y}.png",
-            "max_zoom": 15,
-            "html_attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
-            "attribution": "(C) OpenStreetMap contributors",
-            "variant": "hillshading",
-            "name": "HikeBike.HillShading"
         }
     },
     "BasemapAT": {
@@ -8313,29 +8210,6 @@
             "TileMatrixSet": "PM_4_15",
             "apikey": "your_api_key_here"
         },
-        "Impacts-climat-frequentation-ferroviaire-gare": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    41.3252,
-                    -5.1505
-                ],
-                [
-                    51.0991,
-                    9.5705
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 14,
-            "format": "image/png",
-            "style": "normal",
-            "variant": "IMPACTS-CLIMAT-Frequentation-ferroviaire-gare",
-            "name": "GeoportailFrance.Impacts-climat-frequentation-ferroviaire-gare",
-            "TileMatrixSet": "PM_6_14",
-            "apikey": "your_api_key_here"
-        },
         "Impacts-climat-localisation-arrets-bus": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -8351,12 +8225,12 @@
                 ]
             ],
             "min_zoom": 6,
-            "max_zoom": 15,
+            "max_zoom": 16,
             "format": "image/png",
             "style": "normal",
             "variant": "IMPACTS-CLIMAT-Localisation-arrets-bus",
             "name": "GeoportailFrance.Impacts-climat-localisation-arrets-bus",
-            "TileMatrixSet": "PM_6_15",
+            "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
         "Impacts-climat-monuments-nationaux": {
@@ -8472,6 +8346,29 @@
             "variant": "IMPACTS-CLIMAT-Trafic-oyen-Journalier-Annuel",
             "name": "GeoportailFrance.Impacts-climat-trafic-oyen-journalier-annuel",
             "TileMatrixSet": "PM_4_15",
+            "apikey": "your_api_key_here"
+        },
+        "Impacts-climat-arrets-bus": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -27.0,
+                    -178.0
+                ],
+                [
+                    51.0,
+                    167.0
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "IMPACTS-CLIMAT-arrets-bus",
+            "name": "GeoportailFrance.Impacts-climat-arrets-bus",
+            "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
         "Inpe": {
@@ -11970,6 +11867,29 @@
             "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
+        "Ocsge_Urba_2024_2026": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.3896,
+                    -63.1619
+                ],
+                [
+                    51.089,
+                    55.8367
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "OCSGE.URBA_2024-2026",
+            "name": "GeoportailFrance.Ocsge_Urba_2024_2026",
+            "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
         "Ocsge_Usage": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -12129,6 +12049,29 @@
             "variant": "OFB_INTERDICTION-ZAER-SAUF-TOITURE",
             "name": "GeoportailFrance.Ofb_interdiction-zaer-sauf-toiture",
             "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
+        "Ofb_zones-humides-probables": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    41.0,
+                    -6.0
+                ],
+                [
+                    52.0,
+                    10.0
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/png",
+            "style": "zones_humides",
+            "variant": "OFB_ZONES-HUMIDES-PROBABLES",
+            "name": "GeoportailFrance.Ofb_zones-humides-probables",
+            "TileMatrixSet": "PM_0_15",
             "apikey": "your_api_key_here"
         },
         "Ortho-edugeo_pyr-png_wld_wm": {
@@ -16157,6 +16100,29 @@
             "TileMatrixSet": "PM_6_16",
             "apikey": "your_api_key_here"
         },
+        "Parcs_et_jardins_2024_2026": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.3896,
+                    -63.1619
+                ],
+                [
+                    51.089,
+                    55.8367
+                ]
+            ],
+            "min_zoom": 6,
+            "max_zoom": 16,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "PARCS-ET-JARDINS.2024-2026",
+            "name": "GeoportailFrance.Parcs_et_jardins_2024_2026",
+            "TileMatrixSet": "PM_6_16",
+            "apikey": "your_api_key_here"
+        },
         "Parking_Sup_500": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -16293,29 +16259,6 @@
             "style": "normal",
             "variant": "PCRS79_2025",
             "name": "GeoportailFrance.Pcrs79_2025",
-            "TileMatrixSet": "2154_5cm_6_22",
-            "apikey": "your_api_key_here"
-        },
-        "Pcrs79_2026": {
-            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
-            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
-            "attribution": "Geoportail France",
-            "bounds": [
-                [
-                    45.962,
-                    -0.908307
-                ],
-                [
-                    47.1147,
-                    0.227167
-                ]
-            ],
-            "min_zoom": 6,
-            "max_zoom": 22,
-            "format": "image/jpeg",
-            "style": "normal",
-            "variant": "PCRS79_2026",
-            "name": "GeoportailFrance.Pcrs79_2026",
             "TileMatrixSet": "2154_5cm_6_22",
             "apikey": "your_api_key_here"
         },
@@ -18734,6 +18677,29 @@
             "TileMatrixSet": "PM_0_18",
             "apikey": "your_api_key_here"
         },
+        "Vaucluse-1973-pan-cosia": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    43.6419,
+                    4.62822
+                ],
+                [
+                    44.3446,
+                    5.78096
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 19,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "VAUCLUSE-1973-PAN-COSIA",
+            "name": "GeoportailFrance.Vaucluse-1973-pan-cosia",
+            "TileMatrixSet": "PM_0_19",
+            "apikey": "your_api_key_here"
+        },
         "Vaucluse-1996-ortho": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
@@ -18777,6 +18743,75 @@
             "style": "normal",
             "variant": "VAUCLUSE-1996-PAN-COSIA",
             "name": "GeoportailFrance.Vaucluse-1996-pan-cosia",
+            "TileMatrixSet": "PM_0_19",
+            "apikey": "your_api_key_here"
+        },
+        "Vaucluse-1996-pan-cosia-artif": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    43.6329,
+                    4.62641
+                ],
+                [
+                    44.371,
+                    5.79424
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 19,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "VAUCLUSE-1996-PAN-COSIA-ARTIF",
+            "name": "GeoportailFrance.Vaucluse-1996-pan-cosia-artif",
+            "TileMatrixSet": "PM_0_19",
+            "apikey": "your_api_key_here"
+        },
+        "Vaucluse-1996-rgb-cosia": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    43.6419,
+                    4.62822
+                ],
+                [
+                    44.3446,
+                    5.78096
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 19,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "VAUCLUSE-1996-RGB-COSIA",
+            "name": "GeoportailFrance.Vaucluse-1996-rgb-cosia",
+            "TileMatrixSet": "PM_0_19",
+            "apikey": "your_api_key_here"
+        },
+        "Vaucluse-mosa-1971-1981-sis-cosia": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    43.6419,
+                    4.62822
+                ],
+                [
+                    44.3446,
+                    5.78096
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 19,
+            "format": "image/png",
+            "style": "normal",
+            "variant": "VAUCLUSE-MOSA-1971-1981-SIS-COSIA",
+            "name": "GeoportailFrance.Vaucluse-mosa-1971-1981-sis-cosia",
             "TileMatrixSet": "PM_0_19",
             "apikey": "your_api_key_here"
         },
@@ -19056,18 +19091,41 @@
             "TileMatrixSet": "PM_4_14",
             "apikey": "your_api_key_here"
         },
+        "Drone_ccin_pyram_wmts": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    46.9922,
+                    -2.3047
+                ],
+                [
+                    47.0053,
+                    -2.2921
+                ]
+            ],
+            "min_zoom": 10,
+            "max_zoom": 22,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "drone_ccin_pyram_wmts",
+            "name": "GeoportailFrance.Drone_ccin_pyram_wmts",
+            "TileMatrixSet": "2154_5cm_10_22",
+            "apikey": "your_api_key_here"
+        },
         "Ehpad_hopitaux_france": {
             "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
             "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
             "attribution": "Geoportail France",
             "bounds": [
                 [
-                    -21.4215,
-                    -61.5234
+                    -27.0,
+                    -178.0
                 ],
                 [
-                    51.2711,
-                    55.8984
+                    51.0,
+                    167.0
                 ]
             ],
             "min_zoom": 4,
@@ -19123,6 +19181,29 @@
             "variant": "hedge.hedge",
             "name": "GeoportailFrance.Hedge_Hedge",
             "TileMatrixSet": "PM_7_18",
+            "apikey": "your_api_key_here"
+        },
+        "Hydro_ardennes_pyramide_raster_wmts": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    47.9409,
+                    1.99937
+                ],
+                [
+                    50.2587,
+                    5.87344
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 16,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "hydro_ardennes_pyramide_raster_wmts",
+            "name": "GeoportailFrance.Hydro_ardennes_pyramide_raster_wmts",
+            "TileMatrixSet": "PM_0_16",
             "apikey": "your_api_key_here"
         },
         "Licence_sv_wmts": {
@@ -19261,6 +19342,29 @@
             "variant": "orthophoto_1991_calvados",
             "name": "GeoportailFrance.Orthophoto_1991_calvados",
             "TileMatrixSet": "PM_0_18",
+            "apikey": "your_api_key_here"
+        },
+        "Pcrs_52_3857_wmts": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    47.5703,
+                    4.61994
+                ],
+                [
+                    48.773,
+                    5.89851
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 21,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "pcrs_52_3857_wmts",
+            "name": "GeoportailFrance.Pcrs_52_3857_wmts",
+            "TileMatrixSet": "PM_0_21",
             "apikey": "your_api_key_here"
         },
         "Pcrs_cc_ile_de_noirmoutier_2026_wmts": {
@@ -19469,11 +19573,126 @@
             "name": "GeoportailFrance.Zzz_nl_test_bdortho_le_havre",
             "TileMatrixSet": "PM_0_19",
             "apikey": "your_api_key_here"
+        },
+        "Zzz_test_al_atelier_maj_donnees_vecteur_insee": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.4206,
+                    -61.2962
+                ],
+                [
+                    51.1862,
+                    55.8706
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "zzz_test_AL_atelier_maj_donnees_vecteur_insee",
+            "name": "GeoportailFrance.Zzz_test_al_atelier_maj_donnees_vecteur_insee",
+            "TileMatrixSet": "PM_0_15",
+            "apikey": "your_api_key_here"
+        },
+        "Zzz_test_cb_atelier_maj_donnees_vecteur_insee": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.4206,
+                    -61.2962
+                ],
+                [
+                    51.1862,
+                    55.8706
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "zzz_test_CB_atelier_maj_donnees_vecteur_insee",
+            "name": "GeoportailFrance.Zzz_test_cb_atelier_maj_donnees_vecteur_insee",
+            "TileMatrixSet": "PM_0_15",
+            "apikey": "your_api_key_here"
+        },
+        "Zzz_test_fh_atelier_maj_donnees_vecteur_insee": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.4206,
+                    -61.2962
+                ],
+                [
+                    51.1862,
+                    55.8706
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "zzz_test_FH_atelier_maj_donnees_vecteur_insee",
+            "name": "GeoportailFrance.Zzz_test_fh_atelier_maj_donnees_vecteur_insee",
+            "TileMatrixSet": "PM_0_15",
+            "apikey": "your_api_key_here"
+        },
+        "Zzz_test_md_atelier_maj_donnees_vecteur_insee": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.4206,
+                    -61.2962
+                ],
+                [
+                    51.1862,
+                    55.8706
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "zzz_test_MD_atelier_maj_donnees_vecteur_insee",
+            "name": "GeoportailFrance.Zzz_test_md_atelier_maj_donnees_vecteur_insee",
+            "TileMatrixSet": "PM_0_15",
+            "apikey": "your_api_key_here"
+        },
+        "Zzz_test_nl_atelier_maj_donnees_vecteur_insee": {
+            "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&STYLE={style}&TILEMATRIXSET={TileMatrixSet}&FORMAT={format}&LAYER={variant}&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+            "html_attribution": "<a target=\"_blank\"href=\"https://www.geoportail.gouv.fr/\">Geoportail France</a>",
+            "attribution": "Geoportail France",
+            "bounds": [
+                [
+                    -21.4206,
+                    -61.2962
+                ],
+                [
+                    51.1862,
+                    55.8706
+                ]
+            ],
+            "min_zoom": 0,
+            "max_zoom": 15,
+            "format": "image/jpeg",
+            "style": "normal",
+            "variant": "zzz_test_NL_atelier_maj_donnees_vecteur_insee",
+            "name": "GeoportailFrance.Zzz_test_nl_atelier_maj_donnees_vecteur_insee",
+            "TileMatrixSet": "PM_0_15",
+            "apikey": "your_api_key_here"
         }
     },
     "OneMapSG": {
         "Default": {
-            "url": "https://maps-{s}.onemap.sg/v3/{variant}/{z}/{x}/{y}.png",
+            "url": "https://www.onemap.gov.sg/maps/tiles/{variant}/{z}/{x}/{y}.png",
             "variant": "Default",
             "min_zoom": 11,
             "max_zoom": 18,
@@ -19487,12 +19706,12 @@
                     103.502
                 ]
             ],
-            "html_attribution": "<img src=\"https://docs.onemap.sg/maps/images/oneMap64-01.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
-            "attribution": "![](https://docs.onemap.sg/maps/images/oneMap64-01.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
+            "html_attribution": "<img src=\"https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
+            "attribution": "![](https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
             "name": "OneMapSG.Default"
         },
         "Night": {
-            "url": "https://maps-{s}.onemap.sg/v3/{variant}/{z}/{x}/{y}.png",
+            "url": "https://www.onemap.gov.sg/maps/tiles/{variant}/{z}/{x}/{y}.png",
             "variant": "Night",
             "min_zoom": 11,
             "max_zoom": 18,
@@ -19506,12 +19725,12 @@
                     103.502
                 ]
             ],
-            "html_attribution": "<img src=\"https://docs.onemap.sg/maps/images/oneMap64-01.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
-            "attribution": "![](https://docs.onemap.sg/maps/images/oneMap64-01.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
+            "html_attribution": "<img src=\"https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
+            "attribution": "![](https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
             "name": "OneMapSG.Night"
         },
         "Original": {
-            "url": "https://maps-{s}.onemap.sg/v3/{variant}/{z}/{x}/{y}.png",
+            "url": "https://www.onemap.gov.sg/maps/tiles/{variant}/{z}/{x}/{y}.png",
             "variant": "Original",
             "min_zoom": 11,
             "max_zoom": 18,
@@ -19525,12 +19744,12 @@
                     103.502
                 ]
             ],
-            "html_attribution": "<img src=\"https://docs.onemap.sg/maps/images/oneMap64-01.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
-            "attribution": "![](https://docs.onemap.sg/maps/images/oneMap64-01.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
+            "html_attribution": "<img src=\"https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
+            "attribution": "![](https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
             "name": "OneMapSG.Original"
         },
         "Grey": {
-            "url": "https://maps-{s}.onemap.sg/v3/{variant}/{z}/{x}/{y}.png",
+            "url": "https://www.onemap.gov.sg/maps/tiles/{variant}/{z}/{x}/{y}.png",
             "variant": "Grey",
             "min_zoom": 11,
             "max_zoom": 18,
@@ -19544,12 +19763,12 @@
                     103.502
                 ]
             ],
-            "html_attribution": "<img src=\"https://docs.onemap.sg/maps/images/oneMap64-01.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
-            "attribution": "![](https://docs.onemap.sg/maps/images/oneMap64-01.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
+            "html_attribution": "<img src=\"https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
+            "attribution": "![](https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
             "name": "OneMapSG.Grey"
         },
         "LandLot": {
-            "url": "https://maps-{s}.onemap.sg/v3/{variant}/{z}/{x}/{y}.png",
+            "url": "https://www.onemap.gov.sg/maps/tiles/{variant}/{z}/{x}/{y}.png",
             "variant": "LandLot",
             "min_zoom": 11,
             "max_zoom": 18,
@@ -19563,8 +19782,8 @@
                     103.502
                 ]
             ],
-            "html_attribution": "<img src=\"https://docs.onemap.sg/maps/images/oneMap64-01.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
-            "attribution": "![](https://docs.onemap.sg/maps/images/oneMap64-01.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
+            "html_attribution": "<img src=\"https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png\" style=\"height:20px;width:20px;\"/> New OneMap | Map data &copy; contributors, <a href=\"http://SLA.gov.sg\">Singapore Land Authority</a>",
+            "attribution": "![](https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png) New OneMap | Map data (C) contributors, Singapore Land Authority",
             "name": "OneMapSG.LandLot"
         }
     },
@@ -19635,15 +19854,14 @@
         }
     },
     "OpenAIP": {
-        "url": "https://{s}.tile.maps.openaip.net/geowebcache/service/tms/1.0.0/openaip_basemap@EPSG%3A900913@png/{z}/{x}/{y}.{ext}",
+        "url": "https://api.tiles.openaip.net/api/data/openaip/{z}/{x}/{y}.{ext}?apiKey={apiKey}",
         "html_attribution": "<a href=\"https://www.openaip.net/\">openAIP Data</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC-BY-NC-SA</a>)",
         "attribution": "openAIP Data (CC-BY-NC-SA)",
         "ext": "png",
         "min_zoom": 4,
         "max_zoom": 14,
-        "tms": true,
         "detectRetina": true,
-        "subdomains": "12",
+        "apiKey": "<insert your api key here>",
         "name": "OpenAIP"
     },
     "OpenSnowMap": {
