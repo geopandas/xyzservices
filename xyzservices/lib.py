@@ -515,9 +515,12 @@ class TileProvider(Bunch):
         """
         # both attribute and placeholder in url are required to make it work
         for key, val in self.items():
-            if isinstance(val, str) and "<insert your" in val and key in self.url:
-                if any(field == key for _, field, _, _ in Formatter().parse(self.url)):
-                    return True
+            if (
+                isinstance(val, str)
+                and "<insert your" in val
+                and any(field == key for _, field, _, _ in Formatter().parse(self.url))
+            ):
+                return True
         return False
 
     @property
