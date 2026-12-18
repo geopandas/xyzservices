@@ -9,6 +9,7 @@ import urllib.request
 import uuid
 import warnings
 from html import escape
+from string import Formatter
 from typing import Callable
 from urllib.parse import quote
 
@@ -515,7 +516,8 @@ class TileProvider(Bunch):
         # both attribute and placeholder in url are required to make it work
         for key, val in self.items():
             if isinstance(val, str) and "<insert your" in val and key in self.url:
-                return True
+                if any(field == key for _, field, _, _ in Formatter().parse(self.url)):
+                    return True
         return False
 
     @property
