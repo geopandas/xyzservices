@@ -140,6 +140,16 @@ def test_requires_token(private_provider, basic_provider):
     assert basic_provider.requires_token() is False
 
 
+def test_token_name_in_query_parameter(private_provider):
+    provider = private_provider(
+        url="https://example.com/{z}/{x}/{y}?accessToken={public_id}",
+        public_id="demo",
+    )
+    assert provider.requires_token() is False
+    expected = "https://example.com/3/1/2?accessToken=demo"
+    assert provider.build_url(x=1, y=2, z=3) == expected
+
+
 def test_html_repr(basic_provider, retina_provider):
     provider_strings = [
         '<div class="xyz-wrap">',
