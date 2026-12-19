@@ -114,6 +114,7 @@ def test_build_url(
     assert basic_provider.build_url(1, 2, 3) == expected
     assert basic_provider.build_url(1, 2, 3, scale_factor="@2x") == expected
     assert silent_retina_provider.build_url(1, 2, 3) == expected
+    assert retina_provider.build_url(1, 2, 3, scale_factor="") == expected
 
     expected = "https://myserver.com/tiles/3/1/2@2x.png"
     assert retina_provider.build_url(1, 2, 3) == expected
