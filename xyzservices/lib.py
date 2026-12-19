@@ -403,7 +403,8 @@ class TileProvider(Bunch):
         scale_factor : str (optional)
             Scale factor (where supported). For example, you can get double resolution
             (512 x 512) instead of standard one (256 x 256) with ``"@2x"``. If you want
-            to keep a placeholder, pass `"{r}"`.
+            to keep a placeholder, pass `"{r}"`. Pass ``""`` to override a provider
+            default and request standard resolution.
         fill_subdomain : bool (optional, default True)
             Fill subdomain placeholder with the first available subdomain. If False, the
             URL will contain ``{s}`` placeholder for subdomain.
@@ -463,7 +464,7 @@ class TileProvider(Bunch):
                     "to build_url()."
                 )
 
-        if scale_factor:
+        if scale_factor is not None:
             r = scale_factor
             provider.pop("r", None)
         else:
