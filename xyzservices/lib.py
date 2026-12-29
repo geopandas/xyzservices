@@ -393,7 +393,9 @@ class TileProvider(Bunch):
         """
         Build the URL of tiles from the :class:`TileProvider` object
 
-        Can return URL with placeholders or the final tile URL.
+        Can return URL with placeholders or the final tile URL. For Web Mercator
+        templates using ``{-y}``, the row is counted from the bottom when `y`
+        and `z` are supplied; otherwise that placeholder is preserved.
 
         Parameters
         ----------
@@ -474,6 +476,16 @@ class TileProvider(Bunch):
             s = subdomains[0]
         else:
             s = "{s}"
+
+        if "{-y}" in url and "-y" not in provider:
+            try:
+                tile_y, zoom = int(y), int(z)
+            except ValueError:
+                provider["-y"] = "{-y}"
+            else:
+                if not 0 <= zoom <= 63:
+                    raise ValueError("TMS zoom must be between 0 and 63.")
+                provider["-y"] = (1 << zoom) - 1 - tile_y
 
         return url.format(x=x, y=y, z=z, s=s, r=r, **provider)
 
