@@ -283,3 +283,21 @@ def test_query_name():
     queried = xyz.query_name(option_with_underscore)
     assert isinstance(queried, TileProvider)
     assert queried.name == option_with_underscore
+
+
+@pytest.mark.parametrize(
+    "x,y,z,expected_path",
+    [
+        (None, None, None, "{z}/{x}/{-y}"),
+        (1, None, 3, "3/1/{-y}"),
+        (1, 2, 3, "3/1/5"),
+        ("0", "0", "0", "0/0/0"),
+    ],
+)
+def test_build_url_with_tms_y(x, y, z, expected_path):
+    provider = TileProvider(
+        name="TMS tiles",
+        url="https://example.org/tiles/{z}/{x}/{-y}.png",
+        attribution="Tile provider",
+    )
+    assert provider.build_url(x, y, z) == f"https://example.org/tiles/{expected_path}.png"
