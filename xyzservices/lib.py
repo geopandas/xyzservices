@@ -62,7 +62,7 @@ class Bunch(dict):
             children += f"""
             <li class="xyz-child">
                 <input type="checkbox" id="{uid}" class="xyz-checkbox"/>
-                <label for="{uid}">{key} <span>{obj}</span></label>
+                <label for="{uid}">{escape(str(key))} <span>{obj}</span></label>
                 <div class="xyz-inside">
                     {self[key]._repr_html_(inside=True)}
                 </div>
@@ -530,7 +530,9 @@ class TileProvider(Bunch):
             if key != "name":
                 if key != "html_attribution":
                     val = escape(str(val))
-                provider_info += f"<dt><span>{key}</span></dt><dd>{val}</dd>"
+                provider_info += (
+                    f"<dt><span>{escape(str(key))}</span></dt><dd>{val}</dd>"
+                )
 
         style = "" if inside else f"<style>{CSS_STYLE}</style>"
         html = f"""
@@ -539,7 +541,7 @@ class TileProvider(Bunch):
             <div class="xyz-wrap">
                 <div class="xyz-header">
                     <div class="xyz-obj">xyzservices.TileProvider</div>
-                    <div class="xyz-name">{self.name}</div>
+                    <div class="xyz-name">{escape(str(self.name))}</div>
                 </div>
                 <div class="xyz-details">
                     <dl class="xyz-attrs">

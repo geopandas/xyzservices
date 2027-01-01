@@ -190,6 +190,18 @@ def test_html_repr_escapes_values(private_provider, html_attr_provider):
     ) in html_attr_repr
 
 
+def test_html_repr_escapes_labels(basic_provider):
+    provider = basic_provider(name="Routes <local> & regional")
+    provider["zoom <max>"] = 18
+    bunch = Bunch({"Maps <preview>": provider})
+
+    html = bunch._repr_html_()
+
+    assert "Maps &lt;preview&gt;" in html
+    assert "Routes &lt;local&gt; &amp; regional" in html
+    assert "<span>zoom &lt;max&gt;</span>" in html
+
+
 def test_copy(basic_provider):
     basic2 = basic_provider.copy()
     assert isinstance(basic2, TileProvider)
