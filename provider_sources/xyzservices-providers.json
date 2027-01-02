@@ -398,6 +398,16 @@
             "name": "MapTiler.Terrain"
         }
     },
+    "NIMBO": {
+        "Free": {
+            "url": "https://prod-data.nimbo.earth/mapcache-free/wmts/1.0.0/latest/default/kermap/{z}/{y}/{x}.png",
+            "min_zoom": 0,
+            "max_zoom": 18,
+            "html_attribution": "<a href=\"https://nimbo.earth/\">NIMBO by KERMAP</a>. Contains modified Copernicus Sentinel data 2023.",
+            "attribution": "NIMBO by KERMAP. Contains modified Copernicus Sentinel data 2023.",
+            "name": "NIMBO.Free"
+        }
+    },
     "OrdnanceSurvey": {
         "Road": {
             "url": "https://api.os.uk/maps/raster/v1/zxy/Road_3857/{z}/{x}/{y}.png?key={key}",
